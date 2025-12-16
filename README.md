@@ -19,9 +19,7 @@
 
 
 
-npm install
-npm run dev
-npm build
+
 
 
 YourProjectName\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php
